@@ -1,0 +1,16 @@
+{
+  "name": "com.kin-dza-dza.guids-replacer",
+  "version": "1.0.0",
+  "displayName": "Guids Replacer",
+  "type": "library",
+  "unity": "2022.3",
+  "description": "Tool to replace scripts guids from target project to current",
+  "license": "MIT",
+  "dependencies": {
+  },
+  "samples": [
+    {
+    }
+  ],
+  "author": "https://github.com/Svarbo"
+}
